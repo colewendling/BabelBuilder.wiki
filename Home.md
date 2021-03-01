@@ -5,5 +5,7 @@ Welcome to the BabelBuilder wiki!
 * [Live Site](https://www.babelbuilder.com)
 * [Home](https://github.com/colewendling/BabelBuilder/wiki)
 * [MVP List](https://github.com/colewendling/BabelBuilder/wiki/MVP-List)
+* [Technologies-Libraries-API](https://github.com/colewendling/BabelBuilder/wiki/Technologies,-Libraries,-APIs)
+* [Wireframes](https://github.com/colewendling/BabelBuilder/wiki/Wireframes)
 * [Backend](https://github.com/colewendling/BabelBuilder/wiki/Backend)
-* [Timeline](https://github.com/colewendling/BabelBuilder/wiki/Timeline)
+* [Implementation-Timeline](https://github.com/colewendling/BabelBuilder/wiki/Implementation-Timeline)
