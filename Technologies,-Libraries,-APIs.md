@@ -3,7 +3,7 @@
 * CSS
 * Three.js
 * Cannon.js
-* Firebase
+* Google Firebase
 
 ## Technical Challenges:
 * How to cutoff complex segment shapes
