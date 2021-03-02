@@ -1,2 +1,2 @@
-# Babel Builder Diagram
+# BabelBuilder Diagram
 ![](https://github.com/colewendling/BabelBuilder/blob/main/babelbuilder.png?raw=true)
